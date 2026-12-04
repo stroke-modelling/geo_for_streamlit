@@ -16,4 +16,5 @@ dependencies:
   - pip:
     - cmasher==1.9
     - geojson==3.3
+    - kaleido>=1  # for plotly image export
     - traybake
